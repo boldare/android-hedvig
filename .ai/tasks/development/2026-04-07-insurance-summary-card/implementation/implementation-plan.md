@@ -311,7 +311,7 @@ This group creates the `InsuranceSummaryCard` composable, integrates it into `Ho
 
 ## Standards Compliance
 
-Follow standards from `.maister/docs/standards/`:
+Follow standards from `.ai/docs/standards/`:
 
 ### Global
 - `coding-style.md`: ktlint_official (2-space indent, 120 char lines, trailing commas), PascalCase composables, sorted dependencies

@@ -22,7 +22,7 @@ Add an Insurance Summary Card to the Home screen that displays active policies, 
 
 ## Visual Design
 
-Reference: `/Users/szymonkopa/work/android/.maister/tasks/development/2026-04-07-insurance-summary-card/analysis/ui-mockups.md`
+Reference: `/Users/szymonkopa/work/android/.ai/tasks/development/2026-04-07-insurance-summary-card/analysis/ui-mockups.md`
 
 Key design elements:
 - **Container**: `HedvigCard` with default `surfacePrimary` background and `cornerXLarge` shape

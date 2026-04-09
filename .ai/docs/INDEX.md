@@ -14,7 +14,7 @@ Coding standards, conventions, and best practices organized by domain.
 
 ## Project Documentation
 
-Located in `.maister/docs/project/`
+Located in `\.ai/docs/project/`
 
 ### Vision (`project/vision.md`)
 Hedvig Android project vision and purpose: insurance management app for Nordic customers, current state (v14.0.10, 7 years, 13,655 commits), goals for KMP migration, quality improvements, and feature expansion over the next 6-12 months.
@@ -34,7 +34,7 @@ System architecture: feature-based modular MVI with Molecule, 80+ modules across
 
 ### Global Standards
 
-Located in `.maister/docs/standards/global/`
+Located in `\.ai/docs/standards/global/`
 
 #### Coding Style (`standards/global/coding-style.md`)
 Naming consistency, automatic formatting, descriptive names, focused functions, uniform indentation, dead code removal, DRY principle, avoiding unnecessary backward compatibility code. Project-specific: ktlint_official code style (2-space indent, 120 char lines, trailing commas, no wildcard imports, disabled rules), file and class naming conventions (PascalCase files, kebab-case modules, ViewModel/Presenter/Destination/UseCase naming), sorted dependencies via square/sort-dependencies plugin, centralized version catalog in libs.versions.toml.
@@ -56,7 +56,7 @@ Server-side validation, client-side feedback, early input checking, specific err
 
 ### Frontend Standards
 
-Located in `.maister/docs/standards/frontend/`
+Located in `\.ai/docs/standards/frontend/`
 
 #### Accessibility (`standards/frontend/accessibility.md`)
 Semantic HTML, keyboard navigation, color contrast, alt text and labels, screen reader testing, ARIA usage, heading structure, and focus management.
@@ -78,7 +78,7 @@ Mobile-first approach, standard breakpoints, fluid layouts, relative units, cros
 
 ### Testing Standards
 
-Located in `.maister/docs/standards/testing/`
+Located in `\.ai/docs/standards/testing/`
 
 #### Test Writing (`standards/testing/test-writing.md`)
 Testing behavior over implementation, clear test names, mocking external dependencies, fast execution, risk-based testing, balancing coverage and velocity, critical path focus, and appropriate test depth. Project-specific: PR quality gates (4 parallel CI jobs: unit tests, Android lint, ktlint, debug build), Molecule presenter testing (presenter.test with molecule-test), AssertK assertion library (exclusively, no JUnit assertEquals or Google Truth), Turbine for test fakes (Turbine<Either<ErrorMessage, T>>), JUnit 4 with kotlinx.coroutines.test.runTest and TestLogcatLoggingRule, backtick-quoted test method names, test file locations (src/test/kotlin, src/androidTest/kotlin, -test modules).

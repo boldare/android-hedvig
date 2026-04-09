@@ -1,7 +1,7 @@
 # UI Mockups: Insurance Summary Card on Home Screen
 
 **Generated**: 2026-04-07
-**Task Path**: /Users/szymonkopa/work/android/.maister/tasks/development/2026-04-07-insurance-summary-card
+**Task Path**: /Users/szymonkopa/work/android/.ai/tasks/development/2026-04-07-insurance-summary-card
 **Feature Type**: Enhancement (new card slot in existing HomeLayout)
 
 ## Overview
